@@ -1,0 +1,14 @@
+@mixin flex(
+  $jc: flex-start,
+  $ai: stretch,
+  $dir: row,
+  $wrap: nowrap,
+  $gap: 0
+) {
+  display: flex;
+  justify-content: $jc;
+  align-items: $ai;
+  flex-direction: $dir;
+  flex-wrap: $wrap;
+  gap: $gap;
+}
